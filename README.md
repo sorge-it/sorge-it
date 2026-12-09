@@ -23,7 +23,7 @@ Along the way I publish open-source PHP packages for browser tests with Chromium
 - [phpunit-pest-html-assertions](https://github.com/sorge-it/phpunit-pest-html-assertions): checks rendered HTML with CSS selectors, never as a string
 - [safe-unzip](https://github.com/sorge-it/safe-unzip): extracts ZIP files against a strict allow list
 
-I'm also the creator of [HIO-Publisher](https://hio-publisher.de/), the data hub for HISinOne.
+I'm also the creator of [HIO-Publisher](https://hio-publisher.de/), the data hub for German universities running HISinOne.
 
 ## Background
 
