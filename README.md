@@ -1,57 +1,40 @@
-# Hi, I'm Stefan 👋
+![Building the AI-native company.](assets/banner.png)
 
-**PHP Expert · Builder · Agentic Engineer**
+# Hi, I'm Stefan
 
----
+**Agentic Engineer · AI Consultant · Founder WTL**
 
-I'm building for a future where one talented developer can architect, ship, and operate a full product — AI handling the grunt work, humans making the decisions. Minimal process. Maximum output. Exceptional quality.
+Building the AI-native company. I'm a hands-on AI engineer and consultant: I turn AI strategy into production-grade systems that people trust. Agentic engineering is my daily practice: context, harness and loop engineering, evals and agent-to-agent communication.
 
-25 years of PHP. Tech for 40+ startups shipped. Based in Germany. Now building the tools for what comes next.
+## What I believe
 
----
+AI agents and people should work with the same tools. When an agent and a developer can read the same output and act on it the same way, nobody needs a translation layer, a separate dashboard or a dozen apps. I call that Agentic DX.
 
-## 🔥 What I believe
+People decide where they step in: where it matters to them, or where the process requires it. Agents handle the rest.
 
-The terminal is the new workbench. One agent, one interface — from there, a developer runs the entire cycle: capture requirements, plan, build, test, review, deploy, monitor. Not just faster code — a faster *everything*.
+## What I'm building
 
-The tools we build should work natively for humans and machines. No translation layer, no separate dashboards, no context switching between a dozen apps. If an AI agent and a human developer can read the same output and act on it the same way — that's **Agentic DX**. That's what I'm after.
+I'm creating the workbench that turns any team into agent builders.
 
-You decide where you step in — where it matters to you, or where the process demands it. The rest, the agent handles. The future belongs to **builders**!
+Along the way I publish open-source PHP packages for browser tests with Chromium, without Node. They are built for the code that AI coding agents write:
 
----
+- [http-server](https://github.com/sorge-it/http-server): in-process HTTP server for Pest and PHPUnit browser tests
+- [cdp-browser-installer](https://github.com/sorge-it/cdp-browser-installer): installs a pinned, checksum-verified Chrome for PHP browser tests
+- [phpunit-pest-html-assertions](https://github.com/sorge-it/phpunit-pest-html-assertions): checks rendered HTML with CSS selectors, never as a string
+- [safe-unzip](https://github.com/sorge-it/safe-unzip): extracts ZIP files against a strict allow list
 
-## 🚀 What I'm building
+I'm also the creator of [HIO-Publisher](https://hio-publisher.de/), the data hub for HISinOne.
 
-[laravel-ai-teleprompt](https://github.com/sorge-it/laravel-ai-teleprompt) — a single CLI command that gives you the full execution trace of any Laravel application. One call. Full truth. Zero overhead. Built for agents and humans the same way.
+## Background
 
-Founder of [HIO-Publisher](https://hio-publisher.de/) — an ETL product for Germany's academic sector, developed AI-native from day one. Run the way I preach: **builder-mode**, **full stack**, **agent-driven**.
+I started writing PHP in 2001 and joined [Unister](https://de.wikipedia.org/wiki/Unister) in Leipzig as their first employee in 2003. I've worked with startups ever since.
 
----
+At [Rocket Internet](https://www.rocket-internet.com/) in Berlin I was a senior PHP developer for ventures such as HelloFresh and Zalora, and later project CTO for ventures such as EatFirst and Bonativo. At [Project A](https://www.project-a.com/) I worked as a PHP expert on new ventures.
 
-## 🗺️ Background
+In 2013 I founded [WTL](https://wtl.de) and built it into a startup studio: tech for 40+ startups, from the MVP through scaling to the founders' own in-house team. Laravel has been my framework since then.
 
-I started writing PHP in 2001 and joined [Unister](https://de.wikipedia.org/wiki/Unister) as their first employee in 2003 — one of Germany's early internet venture builders. Been in startups ever since.
+Startup mentor at [SpinLab](https://www.spinlab.co/) and other German accelerator programs. Bronze sponsor of the first online [Laracon](https://laracon.net/) in 2021.
 
-Shipped production code with CakePHP, Yii, Zend, Phalcon, and Symfony before settling on Laravel in 2013 and never looking back.
+## Get in touch
 
-Along the way, I built **[WTL Startup Studio](https://wtl.de)** in Germany from scratch and scaled it to 35+ people. We've shipped tech for 40+ startups — e-commerce, marketplaces, sales software, middleware, data pipelines, and products for the energy sector. I led tech for [Rocket Internet](https://www.rocket-internet.com/) ventures in Berlin as Project CTO and worked as a freelance PHP expert for [Project A Ventures](https://www.project-a.com/) on new ventures in Berlin.
-
-Bronze-sponsored the first online [Laracon 2021](https://laracon.net/). Startup mentor at [SpinLab](https://www.spinlab.co/) and other German accelerator programs — passing on what two decades in startups taught me.
-
-3,000+ GitHub contributions in the past year. **I ship.**
-
----
-
-## 🎯 Let's talk business
-
-Passionate about startups, growth, and sales. I set the bar high — and I love working with people who think big and ship fast.
-
-I can help with:
-- **Laravel & AI consulting** — whether you're modernizing legacy, building greenfield, or need me to jump in fast
-- **Sparring for startups** — tech, product, and pragmatic decisions — founder to founder
-
-💬 **[Reach out to me on LinkedIn →](https://www.linkedin.com/in/stefansorge/)** · 👉 [Follow me on GitHub](https://github.com/sorge-it)
-
----
-
-*The future belongs to builders. Let's build it.*
+Available for AI projects. [Send me a DM on LinkedIn](https://www.linkedin.com/in/stefansorge/).
